@@ -1,0 +1,61 @@
+@base_url = http://localhost:3000
+
+### GET {{base_url}}/frutas
+GET {{base_url}}/frutas
+
+### GET {{base_url}}/frutas/1
+GET {{base_url}}/frutas/1
+
+### GET {{base_url}}/frutas/20
+GET {{base_url}}/frutas/20
+
+### GET {{base_url}}/frutas/importe/600
+GET {{base_url}}/frutas/importe/600
+
+### GET {{base_url}}/frutas/importe/1200
+GET {{base_url}}/frutas/importe/1200
+
+### GET {{base_url}}/frutas/nombre/ana
+GET {{base_url}}/frutas/nombre/ana
+
+### GET {{base_url}}/frutas/nombre/lalala
+GET {{base_url}}/frutas/nombre/lalala
+
+### POST {{base_url}}/frutas
+POST {{base_url}}/frutas
+Content-Type: application/json
+
+{
+  "id": 7,
+  "nombre": "Bananuski",
+  "importe": 600,
+  "imagen": "🍌",
+  "stock": 15
+}
+
+### POST {{base_url}}/frutas
+POST {{base_url}}/frutas
+Content-Type: application/json
+
+{
+  "id": 55,
+  "nombre": "Ananuski",
+  "importe": 555,
+  "imagen": "🍍",
+  "stock": 25
+}
+
+### DELETE {{base_url}}/frutas/7
+DELETE {{base_url}}/frutas/7
+
+### PUT {{base_url}}/frutas/55
+PUT {{base_url}}/frutas/25
+Content-Type: application/json
+
+{
+  "id": 55,
+  "nombre": "Ananaski",
+  "importe": 222,
+  "imagen": "🍍🍍",
+  "stock": 22
+}
